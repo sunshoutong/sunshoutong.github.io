@@ -1,0 +1,16 @@
+# Minimal _config.yml using the remote_theme approach
+title: "Your Name"
+email: your-email@example.com
+description: "A short description"
+
+# Use the Minimal Mistakes remote theme
+remote_theme: "mmistakes/minimal-mistakes"
+
+# Plugins required for remote_theme and common extras
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Optional: site permalink and other basics
+permalink: /:title/
